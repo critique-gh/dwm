@@ -41,5 +41,12 @@ install: all
 uninstall:
 	rm -f ${DESTDIR}${PREFIX}/bin/dwm\
 		${DESTDIR}${MANPREFIX}/man1/dwm.1
+display:
+	Xephyr -resizeable -br -ac -noreset -screen 1920x1200 :1 & disown
+
+test: display clean all
+	DISPLAY=:1 ./dwm
+
+
 
 .PHONY: all clean dist install uninstall
