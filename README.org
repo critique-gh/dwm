@@ -1,11 +1,18 @@
 * patches to add
-- attachbottom
-- statusbaricons
-- cycle tags 
-- cycle empty tags
-- cubes instead of tag numbers
-- fullscreen patch
-- barheight patch
+** DONE attachbottom 
+CLOSED: [2026-01-18 Sun 11:06]
+patched successfully
+** TODO statusbaricons
+** TODO cycle tags 
+** TODO cycle empty tags
+** TODO cubes instead of tag numbers
+** TODO fullscreen patch
+** DONE barheight patch
+CLOSED: [2026-01-18 Sun 11:18]
+patched successfully : change font size to modify the height and bh variable to change space around the font
+[[https://dwm.suckless.org/patches/bar_height/][suckless website]]
+
+** TODO gapps patch
 
 * Things to learn 
 - write simple make files to compile and test dwm using xephyr
