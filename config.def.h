@@ -21,8 +21,8 @@ static const char col_gray4[]       = "#eeeeee"; /* white colour for i don't kno
 static const char col_cyan[]        = "#005577"; /* default accent colour*/
 static const char *colors[][3]      = {
 	/*               fg         bg         border   */
-	[SchemeNorm] = { col_gray3, col_gray1, col_gray2 },
-	[SchemeSel]  = { col_gray4, col_cyan,  col_cyan  },
+	[SchemeNorm] = { col_gray3, col_gray1, col_gray2 }, /* Colors for unfocused windows and normal bar elements */
+	[SchemeSel]  = { col_gray1, col_gray3,  col_gray4  }, /* Colors for the focused window (title) and selected tags */
 	[SchemeTitle]  = { col_gray4, col_gray1,  col_cyan  },
 };
 
@@ -48,9 +48,9 @@ static const int refreshrate = 120;  /* refresh rate (per second) for client mov
 
 static const Layout layouts[] = {
 	/* symbol     arrange function */
-	{ "[]=",      tile },    /* first entry is default */
-	{ "><>",      NULL },    /* no layout function means floating behavior */
-	{ "[M]",      monocle },
+	{ "",      tile },    /* first entry is default */
+	{ "",      NULL },    /* no layout function means floating behavior */
+	{ "",      monocle },
 };
 
 /* key definitions */
