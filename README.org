@@ -12,7 +12,9 @@ CLOSED: [2026-01-18 Sun 11:18]
 patched successfully : change font size to modify the height and bh variable to change space around the font
 [[https://dwm.suckless.org/patches/bar_height/][suckless website]]
 
-** TODO gapps patch
+** DONE gapps patch
+CLOSED: [2026-01-18 Sun 12:47]
+patched and happy with the results
 
 * Things to learn 
 - write simple make files to compile and test dwm using xephyr
