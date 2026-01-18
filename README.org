@@ -1,0 +1,12 @@
+* patches to add
+- attachbottom
+- statusbaricons
+- cycle tags 
+- cycle empty tags
+- cubes instead of tag numbers
+- fullscreen patch
+- barheight patch
+
+* Things to learn 
+- write simple make files to compile and test dwm using xephyr
+
