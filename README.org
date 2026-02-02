@@ -5,12 +5,8 @@ patched successfully
 ** TODO statusbaricons
 ** TODO cycle tags 
 ** TODO cycle empty tags
-** CANCELLED cubes instead of tag numbers
-CLOSED: [2026-01-18 Sun 13:00]
-added but didn't like, hence removed
-** DONE fullscreen patch
-CLOSED: [2026-01-18 Sun 13:00]
-added the patch and happy with the results
+** TODO cubes instead of tag numbers
+** TODO fullscreen patch
 ** DONE barheight patch
 CLOSED: [2026-01-18 Sun 11:18]
 patched successfully : change font size to modify the height and bh variable to change space around the font
